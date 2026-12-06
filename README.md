@@ -20,8 +20,8 @@ npx skills add bodadotsh/npm-security-best-practices
 <img src="https://img.shields.io/badge/hacker%20news%20discussion-ff6600" alt="hn discussion"/>
 </a>
 
-<a href="https://lessnews.dev">
-<img src="./lessnews.png" alt="lessnews.dev - webdev newsfeed for busy developers" />
+<a href="https://js.guide">
+<img src="./js-guide.png" alt="js.guide - handpicked links, designed to help you discover with confidence" />
 </a>
 
 ## Table of Contents

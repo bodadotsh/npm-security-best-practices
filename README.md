@@ -10,6 +10,9 @@
 > [!TIP]
 > This repository covers `npm`, `bun`, `deno`, `pnpm`, `yarn` and more.
 
+> [!WARNING]
+> Deno's team [joined Cloudflare](https://deno.com/blog/cloudflare) in October 2026: the `deno` runtime gets monthly bug-fix and security releases for one more year, then its development ends. Community forks include [Ende](https://github.com/theende/ende) and [Dodo](https://github.com/are-we-dodo-yet/dodo).
+
 Add to your agent:
 
 ```sh

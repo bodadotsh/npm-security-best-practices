@@ -446,6 +446,14 @@ brin (for the agents): <https://github.com/superagent-ai/brin>
 npm install -g brin
 ```
 
+`shipvet` (for AI-generated code, slopsquatting & GitHub Actions): <https://github.com/bradley0710/shipvet>
+
+Zero-dependency CLI & read-only MCP server (MIT core, optional paid Pro reporting flags). Runs offline static checks (`--no-registry`) for typosquatting, leaked secrets, invisible BiDi prompt injection, MCP configs, copyleft licenses, and unpinned GitHub Actions, plus optional registry existence checks for hallucinated packages.
+
+```sh
+npx -y shipvet@1.4.0 scan . --no-registry
+```
+
 > [!TIP]
 > GitHub Actions has became a popular target for attacks, see [Megalodon](https://safedep.io/megalodon-mass-github-repo-backdooring-ci-workflows/) and [TanStack Postmortem](https://tanstack.com/blog/npm-supply-chain-compromise-postmortem). Therefore, it is _highly recommended_ to not only secure/audit `npm` dependencies, but also other dependencies like `github actions` or `docker images`.
 

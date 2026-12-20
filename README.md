@@ -537,6 +537,8 @@ Developing code in an isolated environment is a popular and effective way of pre
 
 Cloud sandbox also offer an easier setup path and can be used directly within browsers, popular products are: [CodeSandbox](https://codesandbox.io), [Ona (prev Gitpod)](https://ona.com/), [GitHub Codespaces](https://github.com/features/codespaces), and many more.
 
+When the install is run by an AI coding agent rather than by you, the blast radius matters more than the convenience: a `postinstall` script runs with whatever the agent's environment can reach. Giving each agent task its own sealed microVM, with no credentials and no network beyond an allowlist, keeps a malicious script inside that one VM — [E2B](https://e2b.dev), [Daytona](https://www.daytona.io), and [kosa8](https://kosa8.com) all take this approach.
+
 Container-based development are also gaining adoptions, especially with the [Development Containers](https://containers.dev/) specification that is focused on enriching containers with development specific content and settings.
 
 > Great tutorial by [CJ](https://github.com/w3cj) on setting up dev container: <https://youtu.be/kPMA9cnpScU?t=100>

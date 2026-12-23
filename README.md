@@ -725,6 +725,7 @@ Here are some private registries that you might find useful:
 - Sonatype: <https://help.sonatype.com/en/npm-registry.html>
 - Cloudsmith: <https://cloudsmith.com/>
 - pnpr: <https://pnpm.io/pnpr/>
+- Depot Packages: <https://depot.dev/docs/packages/npm>
 
 > [!IMPORTANT]
 > Private registries have the advantages of separating the supply chain from the public registry, and enforce custom security policies. But they also have the disadvantages of being more complex to setup and maintain, and can be more expensive (cost of storage and bandwidth) to use.

@@ -426,6 +426,14 @@ npq install express
 NPQ_PKG_MGR=pnpm npx npq install fastify
 ```
 
+`npm-install-audit`: <https://github.com/cryptostrapon/npm-install-audit>
+
+Read-only check of a project folder before the first install: install hooks, dependencies that bypass the registry (also in `overrides`), project `.npmrc` settings, git hooks, pnpm settings that approve build scripts, and hooks for coding agents such as Claude Code. No dependencies, no network.
+
+```sh
+npx npm-install-audit ./some-repo
+```
+
 With Bun, we can use its [Security Scanner API](https://bun.com/docs/pm/security-scanner-api)
 
 ```sh

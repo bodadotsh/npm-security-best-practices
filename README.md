@@ -425,7 +425,7 @@ NPQ_PKG_MGR=pnpm npx npq install fastify
 
 `npm-install-audit`: <https://github.com/cryptostrapon/npm-install-audit>
 
-Read-only check of a project folder before the first install: install hooks, dependencies that bypass the registry (also in `overrides`), project `.npmrc` settings and git hooks. No dependencies, no network.
+Read-only check of a project folder before the first install: install hooks, dependencies that bypass the registry (also in `overrides`), project `.npmrc` settings, git hooks, pnpm settings that approve build scripts, and hooks for coding agents such as Claude Code. No dependencies, no network.
 
 ```sh
 npx npm-install-audit ./some-repo
